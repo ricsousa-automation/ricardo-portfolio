@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ricardo Sousa | AI Automation &amp; n8n Systems</title>
+  <meta name="description" content="Self-hosted AI automation, n8n workflows, Docker infrastructure, and practical systems built for UK &amp; European agencies." />
+
+  <!-- Google Fonts: Space Grotesk, Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- =========================
+       NAVIGATION
+       ========================= -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="status-dot"></span>
+        <span>Ricardo Sousa</span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#stack">Stack</a>
+        <a href="#systems">Systems</a>
+        <a href="#about">About</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact" class="nav-cta">Get in touch</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- =========================
+         SECTION 1: HERO
+         ========================= -->
+    <section class="section hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="badge">
+            <span class="mono">// OPEN TO REMOTE UK &amp; EU AGENCY ROLES</span>
+          </div>
+          <h1>I build self-hosted <span class="text-gradient">AI &amp; n8n automation</span> systems that actually run in production.</h1>
+          <p class="hero-sub">
+            From Docker infrastructure and vector databases to automated CRM pipelines and WordPress webhooks. Reliable, low-overhead workflows built without fragile SaaS bloat.
+          </p>
+          <div class="hero-actions">
+            <a href="#systems" class="btn btn-primary">View Systems</a>
+            <a href="#contact" class="btn btn-secondary">Start a Conversation</a>
+          </div>
+        </div>
+
+        <div class="hero-panel">
+          <div class="terminal-bar">
+            <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+            <span class="mono terminal-title">production-stack.yml</span>
+          </div>
+          <div class="terminal-body mono">
+            <p><span class="t-accent">orchestration:</span> n8n (self-hosted)</p>
+            <p><span class="t-accent">infrastructure:</span> Hostinger VPS + Coolify</p>
+            <p><span class="t-accent">containers:</span> Docker Compose</p>
+            <p><span class="t-accent">database:</span> PostgreSQL / Redis / NocoDB</p>
+            <p><span class="t-accent">memory:</span> Qdrant Vector Store</p>
+            <p><span class="t-accent">web:</span> WordPress + Elementor + Webhooks</p>
+            <p class="t-status">&gt; All core services healthy [200 OK]</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+         SECTION 2: STACK
+         ========================= -->
+    <section id="stack" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="mono eyebrow">01 / TECH STACK</span>
+          <h2>Tools I deploy and maintain daily</h2>
+          <p>Focused on self-hosted, subscription-light infrastructure that gives agencies and clients full control over their data.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <span class="mono card-tag">Automation</span>
+            <h3>n8n &amp; Webhooks</h3>
+            <p>Multi-step workflows, REST API integrations, scheduled jobs, error handling, and webhook-driven lead routing.</p>
+          </article>
+
+          <article class="card">
+            <span class="mono card-tag">AI &amp; Data</span>
+            <h3>Qdrant, Postgres &amp; Redis</h3>
+            <p>Vectorising internal knowledge bases for RAG agents, persistent memory, caching, and structured relational storage.</p>
+          </article>
+
+          <article class="card">
+            <span class="mono card-tag">Infrastructure</span>
+            <h3>Docker, Coolify &amp; Linux</h3>
+            <p>Containerised deployments, reverse proxies, automated SSL certificates, DNS routing, and VPS maintenance.</p>
+          </article>
+
+          <article class="card">
+            <span class="mono card-tag">CRM &amp; Ops</span>
+            <h3>NocoDB &amp; MailerLite</h3>
+            <p>Custom self-hosted CRMs connected directly to lead magnets, email sequences, and audience segmentation tables.</p>
+          </article>
+
+          <article class="card">
+            <span class="mono card-tag">Web &amp; CMS</span>
+            <h3>WordPress &amp; Static HTML</h3>
+            <p>WordPress, Elementor, Easy Digital Downloads (EDD), custom HTML/CSS/JS, and fast static sites served via Nginx.</p>
+          </article>
+
+          <article class="card">
+            <span class="mono card-tag">Community</span>
+            <h3>Discourse &amp; Content Ops</h3>
+            <p>Automated member onboarding, category permissions, webhook syncing, and structured content workflows.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+         SECTION 3: SYSTEMS / PROJECTS
+         ========================= -->
+    <section id="systems" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="mono eyebrow">02 / FEATURED SYSTEMS</span>
+          <h2>Production builds &amp; real workflows</h2>
+          <p>Seamlessly integrated system architectures deployed for client workflows, analytics, and operational infrastructure.</p>
+        </div>
+
+        <div class="grid-2">
+          <!-- Project 1: n8n AI Community Assistant -->
+          <article class="card project-card">
+            <div class="project-media">
+              <img src="Portfolio V2 Images/uploaded_file_a44909_final_ready.jpg" alt="n8n Discourse AI Community Assistant Workflow" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <div class="pill-row mono">
+                <span>n8n</span><span>AI Agent</span><span>Gemini Chat Model</span><span>Qdrant</span>
+              </div>
+              <h3>Automated Discourse AI Community Assistant</h3>
+              <p>An intelligent n8n workflow routing incoming Discourse community interactions through Google Gemini chat &amp; embeddings, referenced against a Qdrant vector store to provide contextual answers.</p>
+            </div>
+          </article>
+
+          <!-- Project 2: NocoDB CRM -->
+          <article class="card project-card">
+            <div class="project-media">
+              <img src="Portfolio V2 Images/f206fb-1-v3.jpg" alt="NocoDB CRM Database Interactions" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <div class="pill-row mono">
+                <span>NocoDB</span><span>PostgreSQL</span><span>CRM</span><span>Lead Routing</span>
+              </div>
+              <h3>Automated Lead Magnet &amp; CRM Pipeline</h3>
+              <p>Self-hosted relational database in NocoDB capturing multi-channel leads (Website, Discourse Community), enabling automated audience segmentation, timestamp tracking, and webhook syncs.</p>
+            </div>
+          </article>
+
+          <!-- Project 3: Coolify VPS Stack -->
+          <article class="card project-card">
+            <div class="project-media">
+              <img src="Portfolio V2 Images/2045369079331303594.jpg" alt="Hostinger VPS managed via Coolify" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <div class="pill-row mono">
+                <span>Coolify</span><span>Docker</span><span>Discourse</span><span>WordPress</span>
+              </div>
+              <h3>Zero-Bloat Self-Hosted Ecosystem</h3>
+              <p>Consolidated community forums, CRM database, n8n automation, Qdrant vector DB, and client web properties onto a managed VPS with automated SSL and clean reverse-proxy routing.</p>
+            </div>
+          </article>
+
+          <!-- Project 4: Web Platform -->
+          <article class="card project-card">
+            <div class="project-media">
+              <img src="Portfolio V2 Images/3fbd8e21.jpg" alt="Driving Mentor Hub Landing Page" loading="lazy" />
+            </div>
+            <div class="project-body">
+              <div class="pill-row mono">
+                <span>HTML/CSS</span><span>WordPress</span><span>Elementor</span><span>Onboarding</span>
+              </div>
+              <h3>Custom Web Builds &amp; Client Platforms</h3>
+              <p>Responsive web platform launch for "When Anxiety Takes the Wheel", combining clear visual hierarchy, intake funnels, coaching framework resources, and custom responsive layouts.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+         SECTION 4: ABOUT
+         ========================= -->
+    <section id="about" class="section">
+      <div class="container about-grid">
+        <div>
+          <span class="mono eyebrow">03 / ABOUT</span>
+          <h2>Systems thinker with a calm, practical approach</h2>
+        </div>
+        <div class="about-copy">
+          <p>
+            Before building Docker stacks and n8n workflows, I spent over 21 years in the UK coaching more than 2,000 people through high-pressure situations, followed by hands-on web development and graphic design in northern Portugal.
+          </p>
+          <p>
+            That background shapes how I build automation: keep the architecture simple, document every step clearly, avoid unnecessary subscriptions, and make sure the system still works calmly when real traffic hits.
+          </p>
+          <div class="stats-row">
+            <div class="stat">
+              <span class="stat-num mono">6+</span>
+              <span class="stat-label">Years building WordPress &amp; web systems</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num mono">24/7</span>
+              <span class="stat-label">Self-hosted VPS &amp; Docker uptime</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num mono">UK / EU</span>
+              <span class="stat-label">Remote collaboration &amp; timezones</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+         SECTION 5: FAQ
+         ========================= -->
+    <section id="faq" class="section">
+      <div class="container faq-wrap">
+        <div class="section-header">
+          <span class="mono eyebrow">04 / FAQ</span>
+          <h2>Quick answers</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>What kind of roles or projects are you looking for?</summary>
+            <p>Remote roles with UK and European AI automation agencies, as well as hands-on n8n workflow building, self-hosted VPS/Docker setups, and WordPress webhook integrations.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Do you only work with self-hosted n8n?</summary>
+            <p>I deploy and maintain self-hosted n8n on VPS infrastructure via Coolify and Docker, and I am equally comfortable working inside n8n Cloud or client-managed environments.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Where are you based for timezone purposes?</summary>
+            <p>I am based in northern Portugal (WET / WEST), matching UK timezone directly and sitting just one hour behind Central European Time.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+         SECTION 6: CONTACT (n8n Webhook Form)
+         ========================= -->
+    <section id="contact" class="section">
+      <div class="container contact-wrap">
+        <div class="section-header">
+          <span class="mono eyebrow">05 / CONTACT</span>
+          <h2>Have a question or a workflow in mind?</h2>
+          <p>This form posts directly to an n8n webhook—no third-party plugins, no spam traps.</p>
+        </div>
+
+        <form id="contact-form" class="card contact-form" action="https://n8n.drivingmentorhub.com/webhook/YOUR_WEBHOOK_ID" method="POST">
+          <div class="form-row">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required />
+          </div>
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@company.com" required />
+          </div>
+          <div class="form-row">
+            <label for="topic">What is this about?</label>
+            <select id="topic" name="topic">
+              <option value="agency-role">Agency role / collaboration</option>
+              <option value="n8n-workflow">n8n workflow automation</option>
+              <option value="vps-docker">Self-hosted VPS / Docker setup</option>
+              <option value="general">General question</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Tell me a bit about what you're building..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+          <p id="form-status" class="mono form-status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="mono">&copy; 2026 Ricardo Sousa. Hosted on VPS via Coolify.</p>
+      <div class="footer-links mono">
+        <a href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="#top">Back to top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightweight Webhook Submit Handler -->
+  <script>
+    const form = document.getElementById('contact-form');
+    const statusEl = document.getElementById('form-status');
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      statusEl.textContent = 'Sending...';
+      statusEl.style.color = 'var(--accent-secondary)';
+
+      try {
+        const res = await fetch(form.action, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(Object.fromEntries(new FormData(form)))
+        });
+
+        if (res.ok) {
+          statusEl.textContent = 'Message sent! I will reply shortly.';
+          statusEl.style.color = 'var(--accent)';
+          form.reset();
+        } else {
+          throw new Error('Request failed');
+        }
+      } catch (err) {
+        statusEl.textContent = 'Could not send right now. Please try again later.';
+        statusEl.style.color = '#F87171';
+      }
+    });
+  </script>
+
+</body>
+</html>
